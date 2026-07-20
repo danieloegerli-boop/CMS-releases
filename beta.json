@@ -1,0 +1,15 @@
+{
+  "version": "0.0.0",
+  "channel": "beta",
+  "mandatory": false,
+  "min_version": null,
+  "notes": "Placeholder beta manifest — replaced by CI on the first beta release.",
+  "notes_url": null,
+  "asset": {
+    "name": "CMS-Setup-0.0.0.exe",
+    "size": 0,
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "url": "https://github.com/danieloegerli-boop/CMS-releases/releases"
+  },
+  "signature": null
+}
