@@ -1,15 +1,15 @@
 {
-  "version": "0.0.0",
+  "version": "0.1.0",
   "channel": "stable",
   "mandatory": false,
   "min_version": null,
-  "notes": "Placeholder manifest — replaced by CI on the first real release. The app reads this as 'up to date' until then.",
+  "notes": null,
   "notes_url": null,
   "asset": {
-    "name": "CMS-Setup-0.0.0.exe",
-    "size": 0,
-    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-    "url": "https://github.com/danieloegerli-boop/CMS-releases/releases"
+    "name": "CMS-Setup-0.1.0.exe",
+    "size": 144416543,
+    "sha256": "3f66dc7160dc7c24df35dc228ea0865ef92dd4bcf401a559211e075dea65dfd9",
+    "url": "https://github.com/danieloegerli-boop/CMS-releases/releases/download/v0.1.0/CMS-Setup-0.1.0.exe"
   },
   "signature": null
 }
